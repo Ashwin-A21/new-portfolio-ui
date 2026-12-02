@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Ashwin A, full-stack developer</title>
+    <meta name="description" content="Portfolio of Ashwin A, full-stack developer and Odoo specialist in Mangalore. Read the page, or knock it flat and drive it down the coast." />
+    <meta name="theme-color" content="#103f48" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e2481f'/%3E%3Cpath d='M16 6 26 24H20L16 16 12 24H6Z' fill='%23fff'/%3E%3C/svg%3E" />
+  </head>
+  <body data-mode="flat">
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <div id="spacer"></div>
+    <main id="text"></main>
+
+    <header id="nav">
+      <a class="brand" href="#" data-go="start">Ashwin A<i>.</i></a>
+      <nav aria-label="Page sections">
+        <a href="#" data-go="file0">Work</a>
+        <a href="#" data-go="work">Experience</a>
+        <a href="#" data-go="skills">Skills</a>
+        <a href="#" data-go="contact">Contact</a>
+      </nav>
+      <button id="textToggle" type="button">Text version</button>
+      <button id="drop" type="button">Drive <span class="desk">(D)</span></button>
+      <b id="progress"></b>
+    </header>
+    <div id="hover" hidden></div>
+    <button id="back" class="ui" type="button">Stand the page up <span class="desk">(Esc)</span></button>
+    <nav id="route" aria-label="Jump to a section"></nav>
+    <div id="keys">
+      <span class="desk"><b>WASD / arrows</b>drive</span>
+      <span class="desk"><b>Space</b>handbrake</span>
+      <span class="desk"><b>Enter</b>open</span>
+      <span class="desk"><b>R</b>reset</span>
+      <span class="touch">Hold and drag anywhere to drive</span>
+    </div>
+    <button id="prompt" class="ui" type="button" hidden>
+      <div><b></b><span></span></div>
+      <em>Open ↗</em>
+    </button>
+    <div id="warn" role="status" hidden><b>Restricted area</b><span>Turn back to the road</span></div>
+    <div id="stick" hidden><i></i></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
